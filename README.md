@@ -1,6 +1,6 @@
 # homebrew-claw-currentthink
 
-Homebrew tap for Claw Currentthink Desktop.
+Homebrew tap for Claw Currentthink 中文版。
 
 ## Install
 
